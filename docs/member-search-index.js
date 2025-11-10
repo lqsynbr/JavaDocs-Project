@@ -1,0 +1,1 @@
+memberSearchIndex = [{"p":"<Unnamed>","c":"Mahasiswa","l":"getNama()"},{"p":"<Unnamed>","c":"Mahasiswa","l":"getNim()"},{"p":"<Unnamed>","c":"Mahasiswa","l":"Mahasiswa(String, String)","url":"%3Cinit%3E(java.lang.String,java.lang.String)"},{"p":"<Unnamed>","c":"Mahasiswa","l":"printInfo()"}]
